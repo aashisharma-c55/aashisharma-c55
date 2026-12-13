@@ -70,28 +70,26 @@ A responsive watch showcase website built using HTML and CSS.
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=aashisharma-c55&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=aashisharma-c55\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=aashisharma-c55&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=aashisharma-c55\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=aashisharma-c55&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=aashisharma-c55&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
 ---
 
 ## 🔥 GitHub Streak
 
-\<p align="center">
-&#x20; \<img src="[https://streak-stats.demolab.com?user=aashisharma-c55&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=aashisharma-c55\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=aashisharma-c55&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
 ## 🏆 GitHub Trophies
 
-\<p align="center">
-&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=aashisharma-c55&theme=tokyonight&no-frame=true&column=7](https://github-profile-trophy.vercel.app/?username=aashisharma-c55\&theme=tokyonight\&no-frame=true\&column=7)" width="100%" />
-\</p>
-
----
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=aashisharma-c55&theme=tokyonight&no-frame=true&column=7" width="100%" />
+</p>
 
 ## 🐍 Contribution Snake
 
