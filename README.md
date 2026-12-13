@@ -85,19 +85,12 @@ A responsive watch showcase website built using HTML and CSS.
 
 ---
 
-## 🏆 GitHub Trophies
-
-<p align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=aashisharma-c55&theme=tokyonight&no-frame=true&column=7" width="100%" />
-</p>
 
 ## 🐍 Contribution Snake
 
-\<p align="center">
-&#x20; \<img src="[https://raw.githubusercontent.com/aashisharma-c55/aashisharma-c55/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/aashisharma-c55/aashisharma-c55/output/github-contribution-grid-snake-dark.svg)" alt="Contribution Snake" />
-\</p>
-
----
+<p align="center">
+  <img src="https://raw.githubusercontent.com/aashisharma-c55/aashisharma-c55/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
+</p>
 
 ## 🎯 Current Mode
 
