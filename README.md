@@ -85,13 +85,6 @@ A responsive watch showcase website built using HTML and CSS.
 
 ---
 
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <img src="https://raw.githubusercontent.com/aashisharma-c55/aashisharma-c55/output/github-contribution-grid-snake-dark.svg" alt="GitHub Contribution Snake" width="100%" />
-</p>
-
 ## 🎯 Current Mode
 
 ```python
