@@ -124,10 +124,12 @@ while True:
   </a>
 </p>
 
+---
+
 <p align="center">
-  ✨ Exploring • Learning • Building ✨
+  <strong>✨ Exploring • Learning • Building ✨</strong>
 </p>
 
-\<p align="center">   \<b>✨ Exploring • Learning • Building ✨\</b> \</p>
-
-\<p align="center">   Thanks for visiting my profile! 🚀 \</p>
+<p align="center">
+  Thanks for visiting my profile! 🚀
+</p>
