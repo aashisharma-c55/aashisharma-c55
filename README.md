@@ -1,12 +1,12 @@
 # 👋 Hi, I'm Aashi Sharma!
 
-### 💻 Engineering Student | Web Development Enthusiast | Exploring AI & IoT
+### 💻 Engineering Student | Web Development Enthusiast | Exploring AI & IoT | 3D Modeling | Animation
 
 🎓 Second-Year Computer Science Engineering Student at CGC University, Mohali.
 
 - 🌱 Exploring Web Development, AI, and Internet of Things.
 - 💻 Building projects and improving my programming skills.
-- 🎨 Interested in 3D Modeling and creative technology.
+- 🎨 Interested in 3D Modeling , Animation and creative technology.
 - 🚀 Believe in learning by building and experimenting.
 - 🤝 Always open to collaboration and learning opportunities.
 
