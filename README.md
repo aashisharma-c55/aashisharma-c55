@@ -25,6 +25,7 @@
 ### 🎨 3D Design & Modeling
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
 ![3D Modeling](https://img.shields.io/badge/3D_Modeling-6A5ACD?style=for-the-badge)
+![Animation](https://img.shields.io/badge/Animation-FF69B4?style=for-the-badge)
 
 ### 🛠️ Tools & Technologies
 
