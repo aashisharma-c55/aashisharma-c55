@@ -115,9 +115,18 @@ while True:
 
 ## 🤝 Let's Connect
 
-\<p align="center">   \<a href="[https://github.com/aashisharma-c55](https://github.com/aashisharma-c55)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="[https://www.linkedin.com/](https://www.linkedin.com/)">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/aashisharma-c55">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/aashi-sharma-299815307/">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+</p>
 
----
+<p align="center">
+  ✨ Exploring • Learning • Building ✨
+</p>
 
 \<p align="center">   \<b>✨ Exploring • Learning • Building ✨\</b> \</p>
 
