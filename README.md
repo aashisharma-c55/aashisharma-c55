@@ -56,18 +56,6 @@ A digital study platform designed for CBSE Class 12 students.
 
 🔗 [Live Demo](https://aashisharma-c55.github.io/Toppernotes_12th/)
 
-### ⌚ 3. WATCHES – Watch Showcase Website
-
-A responsive watch showcase website built using HTML and CSS.
-
-- Clean and attractive interface.
-- Watch product showcase.
-- Responsive design.
-
-🔗 [Live Demo](https://aashisharma-c55.github.io/WATCHES/)
-
----
-
 ## 📊 GitHub Statistics
 
 <p align="center">
