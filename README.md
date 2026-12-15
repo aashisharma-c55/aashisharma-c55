@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Aashi Sharma!
+<h1 align="center">AASHI SHARMA</h1>
 
 ### 💻 Engineering Student | Web Development Enthusiast | Exploring AI & IoT | 3D Modeling | Animation
 
