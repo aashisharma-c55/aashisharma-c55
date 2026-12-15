@@ -32,10 +32,6 @@
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Blender](https://img.shields.io/badge/Blender-E87D0D?style=for-the-badge&logo=blender&logoColor=white)
-![ESP32](https://img.shields.io/badge/ESP32-IoT-000000?style=for-the-badge)
-![RFID](https://img.shields.io/badge/RFID-Hardware-blue?style=for-the-badge)
-
----
 
 ## 🚀 Featured Projects
 
