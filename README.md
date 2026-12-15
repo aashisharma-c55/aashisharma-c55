@@ -1,6 +1,6 @@
 <h1 align="center">AASHI SHARMA</h1>
 
-### 💻 Engineering Student | Web Development Enthusiast | Exploring AI & IoT | 3D Modeling | Animation
+<h3 align="center">💻 Engineering Student | Web Development Enthusiast | Exploring AI & IoT | 3D Modeling | Animation</h3>
 
 🎓 Second-Year Computer Science Engineering Student at CGC University, Mohali.
 
